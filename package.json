@@ -1,0 +1,33 @@
+{
+  "name": "xunwu",
+  "version": "1.0.0",
+  "description": "A Chinese lost-item assistant combining traditional divination systems with practical search guidance.",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "e2e": "node tests/browser.mjs",
+    "offline": "npm run build && node scripts/offline.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "lucide-react": "^0.468.0",
+    "lunar-javascript": "^1.7.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "typescript": "5.9",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  }
+}
